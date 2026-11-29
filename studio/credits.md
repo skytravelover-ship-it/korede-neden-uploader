@@ -115,3 +115,11 @@
 | jeonse_aerial | Pexels | Jakob Jin (Seoul) | https://www.pexels.com/photo/aerial-photography-of-apartment-buildings-in-korea-14452238/ |
 | jeonse_street | Pexels | Yena Kwon (Seoul) | https://www.pexels.com/photo/narrow-street-with-cars-parked-beside-concrete-buildings-11851265/ |
 | jip_apt | Pexels | Artem Korolev (Seoul) | https://www.pexels.com/photo/modern-seoul-apartment-buildings-with-autumn-foliage-40559532/ |
+
+## 27-tteokbokki (2026-11-29 추가)
+
+| 파일 | 출처 | 작가 | 원본 페이지 |
+|---|---|---|---|
+| tteok_pan | Pexels | Jeremy Li | https://www.pexels.com/photo/delicious-korean-fried-chicken-and-spicy-tteokbokki-30246917/ (촬영지 표기 없음; 떡볶이 냄비 쪽만 잘라 씀) |
+| tteok_plate | Pexels | Hoony Kim | https://www.pexels.com/photo/soup-on-plate-18283713/ (태그 South Korea; 튀김을 올린 떡볶이) |
+| tteok_stall | Pexels | Marcelo Aut | https://www.pexels.com/photo/vibrant-seoul-street-food-stall-scene-at-night-40813198/ (촬영지 Seoul; 간판에 '떡볶이 TTEOKBOKKI') |

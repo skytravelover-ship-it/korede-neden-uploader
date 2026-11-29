@@ -256,4 +256,16 @@ POSTS.jd = [
   { t: 'text', kicker: 'Türkçede', title: 'Bizde: güle güle oturun', body: 'TDK\'ye göre <b>güle güle</b>, “üzüntüsüz bir hayat sürerek, gönül ferahlığı ile” anlamında bir iyi dilek sözü: güle güle otur, güle güle kullan. <b>Hayırlı olsun</b> da “güle güle kullan” anlamında söylenir.<br><br>Kore\'de aynı dilek hediyenin içinde: alev, köpük ve uzun erişte, yeni evin talihi için.' },
   { t: 'end', ko: '집들이', rom: 'jipdeuri', mean: 'Taşındıktan sonra komşuları ve yakınları çağırıp evi gezdirmek ve yemek ikram etmek.', src: 'Kaynak: Standart Kore Dili Sözlüğü (“jipdeuri”, “jibari”, “deulteok”) · Kore Kültürü Ansiklopedisi (encykorea.aks.ac.kr: “Jipdeuri”) · Kore Halk Kültürü Ansiklopedisi, Kore Ulusal Halk Müzesi (folkency.nfm.go.kr: “Jipdeuri”) · TDK Güncel Türkçe Sözlük (“güle güle”, “hayırlı olsun”)' },
 ];
+// 20주차: 떡볶이 (2026-11-29 작성, 컨펌 대기)
+POSTS.tb = [
+  { t: 'cover', photo: 'tteok_pan', pos: '50% 62%', kicker: 'Sokak lezzeti', q: 'Tteokbokki hep acı mıydı?', dek: 'Hayır. 1960\'lara kadar soya soslu, sığır etli bir yemekti. Gochujang\'lı kırmızı tteokbokki 1950\'lerden sonra ortaya çıktı.' },
+  { t: 'text', photo: 'tteok_plate', pos: '50% 50%', kicker: 'Sözlükte', title: 'İki sos, tek ad', body: 'Standart Kore Dili Sözlüğü\'ne göre <b>tteokbokki</b> <span style="white-space:nowrap">(떡볶이)</span>, kesilmiş <b>garaetteok</b>\'a (uzun, silindir şeklinde beyaz pirinç keki) sebze ve sos katılıp kavrularak yapılan yemek. Sözlük ekliyor: sos <b>soya sosu</b> da olur, <b>gochujang</b> (acı biber ezmesi) da.' },
+  { t: 'steps', kicker: 'Eski tarif', title: 'Önce saray sofrasındaydı', items: ['Adı yemek kitaplarında ilk kez <b>19. yüzyılın sonunda</b> geçer', 'Tarif: pirinç keki, sığır eti, mantar ve sebze; <b>soya sosu</b> ve yağla kavrulur', 'Sarayda ve soylu evlerinde <b>Seollal</b>\'dan (Kore yeni yılı) sonra yenen özel bir yemekti', '1958 ve 1960\'ta gazetede çıkan tarifler de hâlâ soya sosluydu'] },
+  { t: 'text', photo: 'tteok_stall', pos: '50% 16%', kicker: '1950\'lerden sonra', title: 'Kırmızı tteokbokki', body: 'Ansiklopediye göre 1950\'lerden sonra yemek değişti: <b>un keki</b>, balık keki ve sebze, <b>gochujang</b> sosunda kaynatılmaya başlandı. Malzeme ucuzdu; tteokbokki 1970\'lerden sonra herkesin atıştırmalığı oldu.' },
+  { t: 'trio', kicker: 'Bugün', title: 'Üç çeşit, üç ad', rows: [
+    ['궁중떡볶이', 'gungjung-tteokbokki', 'Saray usulü', 'Soya soslu, sığır etli eski tarif'],
+    ['기름떡볶이', 'gireum-tteokbokki', 'Yağda', 'Tongin Pazarı\'nda (Seul); sacda yağla kavrulur'],
+    ['즉석떡볶이', 'jeukseok-tteokbokki', 'Masada', 'Masada, tencerede pişer; erişte, peynir eklenir']] },
+  { t: 'end', ko: '떡볶이', rom: 'tteokbokki', mean: 'Kesilmiş pirinç kekine sebze ve sos katılarak yapılan yemek. Sosu soya sosu da olur, gochujang da.', src: 'Kaynak: Standart Kore Dili Sözlüğü (“tteokbokki”, “garaetteok”) · Kore Halk Kültürü Ansiklopedisi, Kore Ulusal Halk Müzesi (folkency.nfm.go.kr: “Tteokbokki”) · Kore Kültürü Ansiklopedisi (encykorea.aks.ac.kr: “Tteokbokki”)' },
+];
 const NAMES = { A: ['Kore Notları', '@kore.notlari'], B: ['Kore\'de Neden?', '@korede.neden'], C: ['Kore\'de Neden?', '@korede.neden'] };
