@@ -111,7 +111,7 @@
       "type": "carousel",
       "src": "studio/carousels/13-dongji",
       "day": null,
-      "reviewed": false,
+      "reviewed": true,
       "title": "동지 팥죽",
       "category": "gelenek",
       "season": {
@@ -124,7 +124,7 @@
       "type": "carousel",
       "src": "studio/carousels/14-sugo",
       "day": null,
-      "reviewed": false,
+      "reviewed": true,
       "title": "수고하세요 (퇴근 인사)",
       "category": "dil"
     },
@@ -133,7 +133,7 @@
       "type": "carousel",
       "src": "studio/carousels/15-ondol",
       "day": null,
-      "reviewed": false,
+      "reviewed": true,
       "title": "온돌 (바닥 난방)",
       "category": "gunluk"
     },
@@ -142,7 +142,7 @@
       "type": "carousel",
       "src": "studio/carousels/16-copluk",
       "day": null,
-      "reviewed": false,
+      "reviewed": true,
       "title": "쓰레기 종량제 (종량제 봉투)",
       "category": "gunluk"
     },
@@ -151,7 +151,7 @@
       "type": "carousel",
       "src": "studio/carousels/17-paiting",
       "day": null,
-      "reviewed": false,
+      "reviewed": true,
       "title": "파이팅 (화이팅은 틀린 표기)",
       "category": "dil"
     },
@@ -160,7 +160,7 @@
       "type": "carousel",
       "src": "studio/carousels/18-jeya",
       "day": null,
-      "reviewed": false,
+      "reviewed": true,
       "title": "제야의 종 (보신각 33번 타종)",
       "category": "gelenek",
       "season": {
@@ -173,7 +173,7 @@
       "type": "carousel",
       "src": "studio/carousels/19-banchan",
       "day": null,
-      "reviewed": false,
+      "reviewed": true,
       "title": "반찬과 반상 (3첩~12첩)",
       "category": "yemek"
     },
@@ -182,7 +182,7 @@
       "type": "carousel",
       "src": "studio/carousels/20-doljabi",
       "day": null,
-      "reviewed": false,
+      "reviewed": true,
       "category": "gelenek",
       "title": "돌잡이 (첫돌·돌잔치)"
     },
@@ -191,7 +191,7 @@
       "type": "carousel",
       "src": "studio/carousels/21-nunchi",
       "day": null,
-      "reviewed": false,
+      "reviewed": true,
       "category": "dil",
       "title": "눈치 (말하지 않아도 알아채기)"
     },
@@ -200,7 +200,7 @@
       "type": "carousel",
       "src": "studio/carousels/22-jjimjilbang",
       "day": null,
-      "reviewed": false,
+      "reviewed": true,
       "category": "gunluk",
       "title": "찜질방 (한증, 때밀이·때수건)"
     },
@@ -209,7 +209,7 @@
       "type": "carousel",
       "src": "studio/carousels/23-bungeoppang",
       "day": null,
-      "reviewed": false,
+      "reviewed": true,
       "category": "yemek",
       "title": "붕어빵 (겨울 길거리 간식, 풀빵·팥붕·슈붕·붕세권)"
     },
@@ -227,7 +227,7 @@
       "type": "carousel",
       "src": "studio/carousels/25-jeonse",
       "day": null,
-      "reviewed": false,
+      "reviewed": true,
       "category": "gunluk",
       "title": "전세 (월세 없이 보증금 맡기고 사는 집)"
     },
@@ -236,7 +236,7 @@
       "type": "carousel",
       "src": "studio/carousels/26-jipdeuri",
       "day": null,
-      "reviewed": false,
+      "reviewed": true,
       "category": "gelenek",
       "title": "집들이 (새집 초대, 세제·휴지 선물)"
     },
@@ -245,7 +245,7 @@
       "type": "carousel",
       "src": "studio/carousels/27-tteokbokki",
       "day": null,
-      "reviewed": false,
+      "reviewed": true,
       "category": "yemek",
       "title": "떡볶이 (원래는 간장 양념, 고추장은 1950년대 이후)"
     }
