@@ -248,6 +248,15 @@
       "reviewed": true,
       "category": "yemek",
       "title": "떡볶이 (원래는 간장 양념, 고추장은 1950년대 이후)"
+    },
+    {
+      "id": "28-uri",
+      "type": "carousel",
+      "src": "studio/carousels/28-uri",
+      "day": null,
+      "reviewed": false,
+      "category": "dil",
+      "title": "우리 (우리 엄마는 왜 '우리'? 저희·우리나라)"
     }
   ]
 }

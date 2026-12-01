@@ -123,3 +123,4 @@
 | tteok_pan | Pexels | Jeremy Li | https://www.pexels.com/photo/delicious-korean-fried-chicken-and-spicy-tteokbokki-30246917/ (촬영지 표기 없음; 떡볶이 냄비 쪽만 잘라 씀) |
 | tteok_plate | Pexels | Hoony Kim | https://www.pexels.com/photo/soup-on-plate-18283713/ (태그 South Korea; 튀김을 올린 떡볶이) |
 | tteok_stall | Pexels | Marcelo Aut | https://www.pexels.com/photo/vibrant-seoul-street-food-stall-scene-at-night-40813198/ (촬영지 Seoul; 간판에 '떡볶이 TTEOKBOKKI') |
+| uri_family | Pexels | Theodore Nguyen | https://www.pexels.com/photo/family-strolling-along-cheonggyecheon-stream-in-seoul-31925345/ (촬영지 Seoul; 청계천을 걷는 가족 뒷모습) |

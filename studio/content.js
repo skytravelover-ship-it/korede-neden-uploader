@@ -268,4 +268,16 @@ POSTS.tb = [
     ['즉석떡볶이', 'jeukseok-tteokbokki', 'Masada', 'Masada, tencerede pişer; erişte, peynir eklenir']] },
   { t: 'end', ko: '떡볶이', rom: 'tteokbokki', mean: 'Kesilmiş pirinç kekine sebze ve sos katılarak yapılan yemek. Sosu soya sosu da olur, gochujang da.', src: 'Kaynak: Standart Kore Dili Sözlüğü (“tteokbokki”, “garaetteok”) · Kore Halk Kültürü Ansiklopedisi, Kore Ulusal Halk Müzesi (folkency.nfm.go.kr: “Tteokbokki”) · Kore Kültürü Ansiklopedisi (encykorea.aks.ac.kr: “Tteokbokki”)' },
 ];
+// 21주차: 우리 (2026-12-01 작성, 컨펌 대기)
+POSTS.ur = [
+  { t: 'cover', photo: 'uri_family', pos: '50% 60%', kicker: 'Dil', q: 'Koreliler annesinden söz ederken neden “bizim anne” der?', dek: 'Korecede “uri” yalnızca “biz” demek değil. Sözlüğe göre yakınlık da bildirir.' },
+  { t: 'text', kicker: 'Sözlükte', title: 'Biz, bizim, bana yakın', body: 'Standart Kore Dili Sözlüğü\'ne göre <b>uri</b> (우리) bir zamir. İlk anlamı: konuşan ile dinleyeni ya da ikisini de içine alan birçok kişiyi gösterir. Yani <b>biz</b>.<br><br>Üçüncü anlamı farklı: bazı adların önüne gelir ve o şeyin <b>konuşana yakın</b> olduğunu gösterir. Sözlüğün ilk örneği: <b>uri eomma</b>, “bizim anne”.' },
+  { t: 'trio', kicker: 'Günlük dilde', title: 'Kelimesi kelimesine: bizim', rows: [
+    ['우리 엄마', 'uri eomma', 'Bizim anne', 'Konuşanın kendi annesi'],
+    ['우리 동네', 'uri dongne', 'Bizim mahalle', 'Konuşanın oturduğu mahalle'],
+    ['우리나라', 'urinara', 'Bizim ülke', 'Korelilerin kendi ülkesine verdiği ad: Kore']] },
+  { t: 'steps', kicker: 'Kibar hâli', title: 'Büyüklerin yanında: jeohui', items: ['<b>Jeohui</b> (저희), sözlüğe göre “uri”nin alçakgönüllü biçimi', 'Ulusal Kore Dili Enstitüsü\'ne göre kendinden büyük birinin yanında <b>jeohui abeoji</b> (babam) denir', 'Karşıdaki kişi büyük değilse: <b>uri abeoji</b>', 'Aynı mahallede oturanlar kendi aralarında <b>uri dongne</b> der; alçakgönüllü biçime gerek yoktur'] },
+  { t: 'text', kicker: 'Türkçede', title: 'Bizde: bizimki', body: 'TDK\'ye göre <b>bizimki</b>, teklifsiz konuşmada “kadınların kocalarından, kocaların karılarından söz ederken kullandıkları söz”. Bir anlamı da: “yakın çevremizde olan bir kimseden söz ederken kullanılan söz”.<br><br>Korecede de öyle. Sözlük “uri” için şu örneği de veriyor: <b>uri manura</b>, “bizim hanım”. Tek kişi konuşur, ama “benim” demez.' },
+  { t: 'end', ko: '우리', rom: 'uri', kind: 'zamir', mean: 'Biz. Bazı adların önünde: o şeyin konuşana yakın olduğunu gösteren söz.', src: 'Kaynak: Standart Kore Dili Sözlüğü (“uri”, “jeohui”, “urinara”, “manura”) · Ulusal Kore Dili Enstitüsü, danışma örnekleri (korean.go.kr: “jeohui abeoji / uri abeoji”, “jeohui dongne / uri dongne”, “urinara”) · TDK Güncel Türkçe Sözlük (“bizimki”)' },
+];
 const NAMES = { A: ['Kore Notları', '@kore.notlari'], B: ['Kore\'de Neden?', '@korede.neden'], C: ['Kore\'de Neden?', '@korede.neden'] };
