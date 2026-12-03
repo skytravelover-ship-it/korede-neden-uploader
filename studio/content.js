@@ -280,4 +280,16 @@ POSTS.ur = [
   { t: 'text', kicker: 'Türkçede', title: 'Bizde: bizimki', body: 'TDK\'ye göre <b>bizimki</b>, teklifsiz konuşmada “kadınların kocalarından, kocaların karılarından söz ederken kullandıkları söz”. Bir anlamı da: “yakın çevremizde olan bir kimseden söz ederken kullanılan söz”.<br><br>Korecede de öyle. Sözlük “uri” için şu örneği de veriyor: <b>uri manura</b>, “bizim hanım”. Tek kişi konuşur, ama “benim” demez.' },
   { t: 'end', ko: '우리', rom: 'uri', kind: 'zamir', mean: 'Biz. Bazı adların önünde: o şeyin konuşana yakın olduğunu gösteren söz.', src: 'Kaynak: Standart Kore Dili Sözlüğü (“uri”, “jeohui”, “urinara”, “manura”) · Ulusal Kore Dili Enstitüsü, danışma örnekleri (korean.go.kr: “jeohui abeoji / uri abeoji”, “jeohui dongne / uri dongne”, “urinara”) · TDK Güncel Türkçe Sözlük (“bizimki”)' },
 ];
+// 22주차: 쌈 (2026-12-03 작성, 컨펌 대기)
+POSTS.sm = [
+  { t: 'cover', photo: 'ssam_hand', pos: '50% 50%', kicker: 'Sofra', q: 'Kore\'de de sarma var mı?', dek: 'Var: pilav, et ve sos bir yaprağa sarılıp yenir. Adı ssam.' },
+  { t: 'text', photo: 'ssam_set', pos: '50% 62%', kicker: 'Sözlükte', title: 'Yaprağa sarılan lokma', body: 'Sözlüğe göre <b>ssam</b> (쌈), pilavı, eti ya da yan yemekleri <b>marul, lahana, perilla yaprağı</b> gibi yapraklara sararak yenen yemek. Ansiklopediye göre yaprak çiğ de kullanılır, haşlanmış da.' },
+  { t: 'trio', kicker: 'Üç kelime', title: 'Yaprak, sos, öğün', rows: [
+    ['쌈', 'ssam', 'Sargı', 'Pilav, et ya da yan yemek bir yaprağa sarılıp yenir'],
+    ['쌈장', 'ssamjang', 'Sos', 'Çeşnili acı biber ezmesi ya da soya ezmesi; ssama konur'],
+    ['쌈밥', 'ssambap', 'Öğün', 'Yaprağa malzeme, ssamjang ve pilav konup sarılır']] },
+  { t: 'steps', kicker: 'Tarihte', title: 'Goryeo\'nun marulu', items: ['Moğol Yuan döneminde şair <b>Yang Yunfu</b>, bir şiirinde Goryeo (eski Kore) marulunu övdü', 'Şiire düştüğü not: Goryeolular <b>çiğ sebzeye pilav sarıp</b> yer', 'Bir Çin kaynağına göre Goryeo elçilerinin getirdiği marul tohumu çok pahalıydı; adı <b>“bin altın sebzesi”</b> oldu', '19. yüzyıl sonu yemek kitabı: marul yıkanır, yanına ince yeşil soğan ve taç papatyası yaprağı konur; sos <b>gochujang</b>\'lıdır'] },
+  { t: 'text', kicker: 'Türkçede', title: 'Bizde sarma, Kore\'de ssam', body: 'TDK\'ye göre <b>sarma</b>, lahana, pazı ve üzüm yaprağının içine pirinç, bulgur veya kıyma karışımı konarak <b>pişirilen</b> yemek. Kore\'deki ssamda dolgu pilav, et ve sostur.<br><br>Ay takvimine göre yılın ilk ayının 15. gününde yenen ssamın özel bir adı var: <b>bokssam</b> (복쌈). Kuru deniz yosununa ya da geniş bir yaprağa pilav sarılır. Sözlüğe göre anlamı “şansı sarıp yemek”; bol hasat dileğidir.' },
+  { t: 'end', ko: '쌈', rom: 'ssam', kind: 'ad', mean: 'Pilavı, eti ya da yan yemekleri marul, lahana gibi yapraklara sararak yenen yemek.', src: 'Kaynak: Standart Kore Dili Sözlüğü (“ssam”, “ssamjang”, “ssambap”, “bokssam”) · Kore Kültürü Ansiklopedisi (encykorea.aks.ac.kr: “Ssam”, “Sangchussam”) · Kore Halk Kültürü Ansiklopedisi, Kore Ulusal Halk Müzesi (folkency.nfm.go.kr: “Bokssam”) · TDK Güncel Türkçe Sözlük (“sarma”)' },
+];
 const NAMES = { A: ['Kore Notları', '@kore.notlari'], B: ['Kore\'de Neden?', '@korede.neden'], C: ['Kore\'de Neden?', '@korede.neden'] };

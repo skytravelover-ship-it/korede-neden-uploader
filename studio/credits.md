@@ -124,3 +124,10 @@
 | tteok_plate | Pexels | Hoony Kim | https://www.pexels.com/photo/soup-on-plate-18283713/ (태그 South Korea; 튀김을 올린 떡볶이) |
 | tteok_stall | Pexels | Marcelo Aut | https://www.pexels.com/photo/vibrant-seoul-street-food-stall-scene-at-night-40813198/ (촬영지 Seoul; 간판에 '떡볶이 TTEOKBOKKI') |
 | uri_family | Pexels | Theodore Nguyen | https://www.pexels.com/photo/family-strolling-along-cheonggyecheon-stream-in-seoul-31925345/ (촬영지 Seoul; 청계천을 걷는 가족 뒷모습) |
+
+## 29-ssam (2026-12-03 추가)
+
+| 파일 | 출처 | 작가 | 원본 페이지 |
+|---|---|---|---|
+| ssam_hand | Pexels | AMANDA LIM | https://www.pexels.com/photo/a-person-holding-a-green-vegetable-with-pork-barbecue-8178929/ (태그 Korean Food; 촬영지 표기 없음; 상추에 구운 돼지고기를 올린 쌈) |
+| ssam_set | Pexels | thiago japyassu | https://www.pexels.com/photo/korean-barbecue-set-with-bulgogi-and-sides-28977930/ (태그 Korean Food; 촬영지 표기 없음; 상추·밥·반찬 부분만 잘라 씀) |

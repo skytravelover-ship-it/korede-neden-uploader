@@ -257,6 +257,15 @@
       "reviewed": false,
       "category": "dil",
       "title": "우리 (우리 엄마는 왜 '우리'? 저희·우리나라)"
+    },
+    {
+      "id": "29-ssam",
+      "type": "carousel",
+      "src": "studio/carousels/29-ssam",
+      "day": null,
+      "reviewed": false,
+      "category": "yemek",
+      "title": "쌈 (상추에 밥·고기 싸 먹기, 쌈장·쌈밥·복쌈, 터키 sarma 비교)"
     }
   ]
 }
