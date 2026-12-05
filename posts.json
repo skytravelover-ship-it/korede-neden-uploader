@@ -266,6 +266,15 @@
       "reviewed": false,
       "category": "yemek",
       "title": "쌈 (상추에 밥·고기 싸 먹기, 쌈장·쌈밥·복쌈, 터키 sarma 비교)"
+    },
+    {
+      "id": "30-chuguigeum",
+      "type": "carousel",
+      "src": "studio/carousels/30-chuguigeum",
+      "day": null,
+      "reviewed": false,
+      "category": "gelenek",
+      "title": "축의금·부조 (결혼식에 왜 봉투로 돈을? 현물 부조→1980년대 현금, 터키 takı 비교)"
     }
   ]
 }

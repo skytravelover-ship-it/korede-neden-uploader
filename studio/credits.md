@@ -131,3 +131,9 @@
 |---|---|---|---|
 | ssam_hand | Pexels | AMANDA LIM | https://www.pexels.com/photo/a-person-holding-a-green-vegetable-with-pork-barbecue-8178929/ (태그 Korean Food; 촬영지 표기 없음; 상추에 구운 돼지고기를 올린 쌈) |
 | ssam_set | Pexels | thiago japyassu | https://www.pexels.com/photo/korean-barbecue-set-with-bulgogi-and-sides-28977930/ (태그 Korean Food; 촬영지 표기 없음; 상추·밥·반찬 부분만 잘라 씀) |
+
+## 30-chuguigeum (2026-12-05 추가)
+
+| 파일 | 출처 | 작가 | 원본 페이지 |
+|---|---|---|---|
+| chugui_wedding | Pexels | Mohammed Mehdaoui | https://www.pexels.com/photo/traditional-korean-wedding-ceremony-in-seoul-32900314/ (촬영지 Seoul, South Korea; 야외 전통 혼례 장면) |
