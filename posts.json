@@ -275,6 +275,15 @@
       "reviewed": false,
       "category": "gelenek",
       "title": "축의금·부조 (결혼식에 왜 봉투로 돈을? 현물 부조→1980년대 현금, 터키 takı 비교)"
+    },
+    {
+      "id": "31-hagwon",
+      "type": "carousel",
+      "src": "studio/carousels/31-hagwon",
+      "day": null,
+      "reviewed": false,
+      "category": "gunluk",
+      "title": "학원 (서울 학원은 왜 밤 10시에 끝나나? 사전·법적 정의, 교습시간, 터키 dershane 비교)"
     }
   ]
 }

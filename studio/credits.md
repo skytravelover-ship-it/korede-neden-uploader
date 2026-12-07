@@ -137,3 +137,9 @@
 | 파일 | 출처 | 작가 | 원본 페이지 |
 |---|---|---|---|
 | chugui_wedding | Pexels | Mohammed Mehdaoui | https://www.pexels.com/photo/traditional-korean-wedding-ceremony-in-seoul-32900314/ (촬영지 Seoul, South Korea; 야외 전통 혼례 장면) |
+
+## 31-hagwon (2026-12-07 추가)
+
+| 파일 | 출처 | 작가 | 원본 페이지 |
+|---|---|---|---|
+| hagwon_street | Pexels | Elina Volkova (miami302) | https://www.pexels.com/photo/view-of-a-busy-street-in-a-city-26107357/ (촬영지 Seoul, South Korea; 설명 'Yeoksam-ro, Seoul'. 도로 표지판에 휘문고교·대치사거리·학여울역이 보임) |
