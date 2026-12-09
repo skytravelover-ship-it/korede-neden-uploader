@@ -143,3 +143,9 @@
 | 파일 | 출처 | 작가 | 원본 페이지 |
 |---|---|---|---|
 | hagwon_street | Pexels | Elina Volkova (miami302) | https://www.pexels.com/photo/view-of-a-busy-street-in-a-city-26107357/ (촬영지 Seoul, South Korea; 설명 'Yeoksam-ro, Seoul'. 도로 표지판에 휘문고교·대치사거리·학여울역이 보임) |
+
+## 32-banmal (2026-12-09 추가)
+
+| 파일 | 출처 | 작가 | 원본 페이지 |
+|---|---|---|---|
+| banmal_friends | Pexels | Nuhyil Ahammed (nuhyil) | https://www.pexels.com/photo/young-friends-walking-in-bustling-seoul-street-scene-28916457/ (촬영지 Seoul, South Korea; 설명 'Group of young friends strolling through a lively street in Seoul') |

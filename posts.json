@@ -284,6 +284,15 @@
       "reviewed": false,
       "category": "gunluk",
       "title": "학원 (서울 학원은 왜 밤 10시에 끝나나? 사전·법적 정의, 교습시간, 터키 dershane 비교)"
+    },
+    {
+      "id": "32-banmal",
+      "type": "carousel",
+      "src": "studio/carousels/32-banmal",
+      "day": null,
+      "reviewed": false,
+      "category": "dil",
+      "title": "반말 (‘너 누구한테 반말이야?’는 왜 꾸지람? 사전 뜻 2개, 해체·해요체·하십시오체, 터키 sen·siz 비교)"
     }
   ]
 }
