@@ -293,6 +293,15 @@
       "reviewed": false,
       "category": "dil",
       "title": "반말 (‘너 누구한테 반말이야?’는 왜 꾸지람? 사전 뜻 2개, 해체·해요체·하십시오체, 터키 sen·siz 비교)"
+    },
+    {
+      "id": "33-nurungji",
+      "type": "carousel",
+      "src": "studio/carousels/33-nurungji",
+      "day": null,
+      "reviewed": false,
+      "category": "yemek",
+      "title": "누룽지·숭늉 (솥 바닥에 눌어붙은 밥은 버리나? 눌은밥·숭늉·보리차, 터키 kazandibi 비교)"
     }
   ]
 }

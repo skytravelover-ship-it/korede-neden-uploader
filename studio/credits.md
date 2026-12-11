@@ -149,3 +149,9 @@
 | 파일 | 출처 | 작가 | 원본 페이지 |
 |---|---|---|---|
 | banmal_friends | Pexels | Nuhyil Ahammed (nuhyil) | https://www.pexels.com/photo/young-friends-walking-in-bustling-seoul-street-scene-28916457/ (촬영지 Seoul, South Korea; 설명 'Group of young friends strolling through a lively street in Seoul') |
+
+## 33-nurungji (2026-12-11 추가)
+
+| 파일 | 출처 | 작가 | 원본 페이지 |
+|---|---|---|---|
+| nurung_pot | Pexels | makafood ('Korean Food') | https://www.pexels.com/photo/rice-in-pot-8956665/ (설명 'vegetable rice served hot in a traditional stone pot'; 촬영지 표기 없음, 같은 작가의 연속 사진 8896087 받침대에 한글·1588 전화번호가 보임) |
