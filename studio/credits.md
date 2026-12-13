@@ -155,3 +155,9 @@
 | 파일 | 출처 | 작가 | 원본 페이지 |
 |---|---|---|---|
 | nurung_pot | Pexels | makafood ('Korean Food') | https://www.pexels.com/photo/rice-in-pot-8956665/ (설명 'vegetable rice served hot in a traditional stone pot'; 촬영지 표기 없음, 같은 작가의 연속 사진 8896087 받침대에 한글·1588 전화번호가 보임) |
+
+## 34-dojang (2026-12-13 추가)
+
+| 파일 | 출처 | 작가 | 원본 페이지 |
+|---|---|---|---|
+| dojang_houses | Pexels | wal_ 172619 | https://www.pexels.com/photo/dense-urban-housing-in-seoul-south-korea-36178449/ (제목 'Dense Urban Housing in Seoul, South Korea'; 서울 주택가. 한국 도장·인주 실사는 Pexels에 없어 표지 질문 속 '집'을 보여 줌) |

@@ -302,6 +302,15 @@
       "reviewed": false,
       "category": "yemek",
       "title": "누룽지·숭늉 (솥 바닥에 눌어붙은 밥은 버리나? 눌은밥·숭늉·보리차, 터키 kazandibi 비교)"
+    },
+    {
+      "id": "34-dojang",
+      "type": "carousel",
+      "src": "studio/carousels/34-dojang",
+      "day": null,
+      "reviewed": false,
+      "category": "gunluk",
+      "title": "도장·인감 (집 사고팔 때 왜 도장을 찍나? 도장·인감도장·막도장, 인감 신고 1인 1종·7~30mm, 인감증명, 본인서명사실확인서, 터키 mühür 비교)"
     }
   ]
 }
