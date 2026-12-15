@@ -161,3 +161,9 @@
 | 파일 | 출처 | 작가 | 원본 페이지 |
 |---|---|---|---|
 | dojang_houses | Pexels | wal_ 172619 | https://www.pexels.com/photo/dense-urban-housing-in-seoul-south-korea-36178449/ (제목 'Dense Urban Housing in Seoul, South Korea'; 서울 주택가. 한국 도장·인주 실사는 Pexels에 없어 표지 질문 속 '집'을 보여 줌) |
+
+## 35-deokdam (2026-12-15 추가)
+
+| 파일 | 출처 | 작가 | 원본 페이지 |
+|---|---|---|---|
+| deokdam_fireworks | Pexels | Gije Cho | https://www.pexels.com/photo/seoul-tower-against-fireworks-display-at-night-18495177/ (제목 'Seoul Tower against Fireworks Display at Night', 촬영지 Seoul 표기; 남산서울타워 위 불꽃놀이. 새해 행사인지는 사진 설명에 없어 글에서 '새해 불꽃놀이'라고 하지 않음) |
