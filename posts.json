@@ -324,6 +324,15 @@
         "to": "01-05"
       },
       "title": "새해 인사·덕담 (‘새해 복 많이 받으세요’는 왜 ‘복을 받으라’? 사전 뜻 새해·복·덕담, 과거형 덕담, 양력설·음력설·세배, 터키 yılbaşı)"
+    },
+    {
+      "id": "36-tti",
+      "type": "carousel",
+      "src": "studio/carousels/36-tti",
+      "day": null,
+      "reviewed": false,
+      "category": "gelenek",
+      "title": "띠 (태어난 해를 왜 동물로 말하나? 사전 뜻 띠·양띠·띠동갑·동갑·환갑, 12띠 순서, 쥐가 1등인 설화, 2027 정미년, 터키 12 hayvanlı takvim 비교)"
     }
   ]
 }

@@ -167,3 +167,9 @@
 | 파일 | 출처 | 작가 | 원본 페이지 |
 |---|---|---|---|
 | deokdam_fireworks | Pexels | Gije Cho | https://www.pexels.com/photo/seoul-tower-against-fireworks-display-at-night-18495177/ (제목 'Seoul Tower against Fireworks Display at Night', 촬영지 Seoul 표기; 남산서울타워 위 불꽃놀이. 새해 행사인지는 사진 설명에 없어 글에서 '새해 불꽃놀이'라고 하지 않음) |
+
+## 36-tti (2026-12-18 추가)
+
+| 파일 | 출처 | 작가 | 원본 페이지 |
+|---|---|---|---|
+| tti_statues | Pexels | Viridiana Rivera | https://www.pexels.com/photo/stone-zodiac-statues-in-korean-temple-garden-33675543/ (제목 'Stone Zodiac Statues in Korean Temple Garden', 설명 'stone zodiac statues at a Korean temple garden'; 한국 사찰의 십이지 석상. 사찰 이름은 사진 설명에 없어 글에서 밝히지 않음) |
