@@ -173,3 +173,9 @@
 | 파일 | 출처 | 작가 | 원본 페이지 |
 |---|---|---|---|
 | tti_statues | Pexels | Viridiana Rivera | https://www.pexels.com/photo/stone-zodiac-statues-in-korean-temple-garden-33675543/ (제목 'Stone Zodiac Statues in Korean Temple Garden', 설명 'stone zodiac statues at a Korean temple garden'; 한국 사찰의 십이지 석상. 사찰 이름은 사진 설명에 없어 글에서 밝히지 않음) |
+
+## 37-tteokguk (2026-12-19 추가)
+
+| 파일 | 출처 | 작가 | 원본 페이지 |
+|---|---|---|---|
+| tteokguk_hanok | Pexels | Junsu Park | https://www.pexels.com/photo/building-by-street-in-town-in-winter-19669627/ (설명 'A snowy street scene with traditional Korean houses and a pedestrian in winter', 촬영지 South Korea 표기; 눈 내린 한옥 거리. 떡국 실사가 Pexels에 없어 표지에만 씀) |

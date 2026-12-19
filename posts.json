@@ -333,6 +333,19 @@
       "reviewed": false,
       "category": "gelenek",
       "title": "띠 (태어난 해를 왜 동물로 말하나? 사전 뜻 띠·양띠·띠동갑·동갑·환갑, 12띠 순서, 쥐가 1등인 설화, 2027 정미년, 터키 12 hayvanlı takvim 비교)"
+    },
+    {
+      "id": "37-tteokguk",
+      "type": "carousel",
+      "src": "studio/carousels/37-tteokguk",
+      "day": null,
+      "reviewed": false,
+      "category": "yemek",
+      "season": {
+        "from": "01-29",
+        "to": "02-08"
+      },
+      "title": "떡국 (‘떡국 몇 그릇 먹었니?’는 왜 나이 질문? 사전 뜻 떡국·가래떡·설날, 첨세병, ‘나이를 먹다’ vs 터키 yaş almak, 설날 아침 밥 대신 떡국, 가래떡 만들기·꿩고기→쇠고기)"
     }
   ]
 }
