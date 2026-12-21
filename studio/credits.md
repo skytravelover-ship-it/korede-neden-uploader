@@ -179,3 +179,9 @@
 | 파일 | 출처 | 작가 | 원본 페이지 |
 |---|---|---|---|
 | tteokguk_hanok | Pexels | Junsu Park | https://www.pexels.com/photo/building-by-street-in-town-in-winter-19669627/ (설명 'A snowy street scene with traditional Korean houses and a pedestrian in winter', 촬영지 South Korea 표기; 눈 내린 한옥 거리. 떡국 실사가 Pexels에 없어 표지에만 씀) |
+
+## 38-yunnori (2026-12-21 추가)
+
+| 파일 | 출처 | 작가 | 원본 페이지 |
+|---|---|---|---|
+| yut_horse | Pexels | FranKai Silva | https://www.pexels.com/photo/traditional-korean-farmhouse-with-lush-surroundings-34440912/ (제목 'Traditional Korean Farmhouse with Lush Surroundings', 설명 'a traditional Korean farmhouse amidst lush greenery and a horse pasture', 태그 South Korea; 한옥 옆 말 한 마리. 윷놀이 실사가 Pexels에 없어 표지에만 씀: 표지 문장 '모 = 말(at)'의 말) |
