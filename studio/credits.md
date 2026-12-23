@@ -185,3 +185,9 @@
 | 파일 | 출처 | 작가 | 원본 페이지 |
 |---|---|---|---|
 | yut_horse | Pexels | FranKai Silva | https://www.pexels.com/photo/traditional-korean-farmhouse-with-lush-surroundings-34440912/ (제목 'Traditional Korean Farmhouse with Lush Surroundings', 설명 'a traditional Korean farmhouse amidst lush greenery and a horse pasture', 태그 South Korea; 한옥 옆 말 한 마리. 윷놀이 실사가 Pexels에 없어 표지에만 씀: 표지 문장 '모 = 말(at)'의 말) |
+
+## 39-jumin (2026-12-23 추가)
+
+| 파일 | 출처 | 작가 | 원본 페이지 |
+|---|---|---|---|
+| jumin_crossing | Pexels | Elina Volkova (miami302) | https://www.pexels.com/photo/people-crossing-street-in-seoul-23879176/ (제목 'People Crossing Street in Seoul', 설명 'People crossing the street with N Seoul Tower in the background on a sunny day in Seoul'; 뒷모습만 보이는 보행자. 한국 주민등록증 실사는 Pexels에 없어 표지에만 씀) |
