@@ -368,6 +368,15 @@
       "reviewed": false,
       "category": "gunluk",
       "title": "주민등록번호 (주민번호는 왜 생년월일로 시작하나? 사전 뜻 주민등록·주민등록번호·주민등록증, 13자리: 생년월일·성별, 2020년 10월 지역번호 폐지·임의번호, 주민등록증 17세·지문, 번호 변경, 터키 T.C. kimlik numarası 비교)"
+    },
+    {
+      "id": "40-hangnyeondo",
+      "type": "carousel",
+      "src": "studio/carousels/40-hangnyeondo",
+      "day": null,
+      "reviewed": false,
+      "category": "gunluk",
+      "title": "학년도 (한국 학교는 왜 9월이 아니라 3월에 시작하나? 사전 뜻 학년도·입학식·방학, 법: 3월 1일~다음 해 2월 말일, 1949년 법은 4월 1일 → 1961년 개정·1962년 3월 시행, 6-3-3·의무교육 9년·수업일수 190일, 터키 4-4-4 비교)"
     }
   ]
 }

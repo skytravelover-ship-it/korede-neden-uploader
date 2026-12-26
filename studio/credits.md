@@ -191,3 +191,9 @@
 | 파일 | 출처 | 작가 | 원본 페이지 |
 |---|---|---|---|
 | jumin_crossing | Pexels | Elina Volkova (miami302) | https://www.pexels.com/photo/people-crossing-street-in-seoul-23879176/ (제목 'People Crossing Street in Seoul', 설명 'People crossing the street with N Seoul Tower in the background on a sunny day in Seoul'; 뒷모습만 보이는 보행자. 한국 주민등록증 실사는 Pexels에 없어 표지에만 씀) |
+
+## 40-hangnyeondo (2026-12-26 추가)
+
+| 파일 | 출처 | 작가 | 원본 페이지 |
+|---|---|---|---|
+| okul_goyang | Pexels | FREE VIDEO HAPPY (free-video-happy-36420871) | https://www.pexels.com/photo/sunny-day-at-goyang-si-school-sports-field-41136609/ (제목 'Sunny Day at Goyang-si School Sports Field', 설명 'Vibrant urban scene of a school sports field in Goyang-si, South Korea on a sunny day'; 같은 작가의 가로 사진 41136606에 교명 간판이 보이는 한국 초등학교 건물과 운동장. 운동장의 사람은 작아서 식별 안 됨. 표지에만 씀) |
