@@ -197,3 +197,4 @@
 | 파일 | 출처 | 작가 | 원본 페이지 |
 |---|---|---|---|
 | okul_goyang | Pexels | FREE VIDEO HAPPY (free-video-happy-36420871) | https://www.pexels.com/photo/sunny-day-at-goyang-si-school-sports-field-41136609/ (제목 'Sunny Day at Goyang-si School Sports Field', 설명 'Vibrant urban scene of a school sports field in Goyang-si, South Korea on a sunny day'; 같은 작가의 가로 사진 41136606에 교명 간판이 보이는 한국 초등학교 건물과 운동장. 운동장의 사람은 작아서 식별 안 됨. 표지에만 씀) |
+| saat_seoul | Pexels | Theodore Nguyen (thejourneyofframes) | https://www.pexels.com/photo/wall-clock-in-seoul-city-cafe-with-korean-signs-31909200/ (제목 'Wall Clock in Seoul City Cafe with Korean Signs', 설명 'A vintage wall clock in a Seoul cafe with Korean signage'; 사진 속 한글 안내판 '금연구역'·'CCTV 촬영'·'학교앞' 확인. 사람 없음. 표지에만 씀) |
