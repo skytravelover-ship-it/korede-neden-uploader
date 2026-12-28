@@ -2,62 +2,67 @@
   "01-hitap": {
     "likes": 0,
     "comments": 0,
-    "insights_error": "GET 18378695938241057/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJ2lKCEwDYXLXvkd3lqDM7e\"}}"
+    "insights_error": "GET 18378695938241057/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APby1w0XmnoLw88hJoGaBOH\"}}"
   },
-  "_fetched_at": "2026-12-28T02:34:55+00:00",
+  "_fetched_at": "2026-12-28T21:19:05+00:00",
   "03-kimjang": {
     "likes": 0,
     "comments": 0,
-    "insights_error": "GET 18194158933405405/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbJGu6z18-biEM7tb17dP6t\"}}"
+    "insights_error": "GET 18194158933405405/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AkVyrqE0C5IKi27Ukib13_u\"}}"
   },
   "04-suneung": {
     "likes": 0,
     "comments": 0,
-    "insights_error": "GET 18474413584138863/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AinTYFPo17ocnuM7GShuzax\"}}"
+    "insights_error": "GET 18474413584138863/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1PU_ty2-Zttxs7MRqpYswj\"}}"
   },
   "06-bahsis": {
     "likes": 0,
     "comments": 0,
-    "insights_error": "GET 18146016352595809/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AT3QoQLWtrfWPbyA3cD85SS\"}}"
+    "insights_error": "GET 18146016352595809/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AtVEuNumqFHR7ixZAuDxZ4S\"}}"
   },
   "10-selam": {
     "likes": 0,
     "comments": 0,
-    "insights_error": "GET 18150548026564192/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AiA6F7vWWDhQkDCKt-j2tbE\"}}"
+    "insights_error": "GET 18150548026564192/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWf_IhKjeFfsfYM7o1jhOia\"}}"
   },
   "11-yemek-selami": {
     "likes": 0,
     "comments": 0,
-    "insights_error": "GET 18174342388422426/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AamQdya3hiWHQ4Nq7MxjCAF\"}}"
+    "insights_error": "GET 18174342388422426/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFZBImsucV8r4jg5-_9pQog\"}}"
   },
   "12-sujeo": {
     "likes": 0,
     "comments": 0,
-    "insights_error": "GET 18123214985072147/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Af3XvGCWUhDyC0CQ5bxCXS8\"}}"
+    "insights_error": "GET 18123214985072147/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A-_r5_qf0JJYHH_nVZK6oYG\"}}"
   },
   "14-sugo": {
     "likes": 0,
     "comments": 0,
-    "insights_error": "GET 18654411106049578/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Af9xImLaXMyD5-enT-1fyh4\"}}"
+    "insights_error": "GET 18654411106049578/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AIitw3arFGOgGB4iWhfX_Iu\"}}"
   },
   "15-ondol": {
     "likes": 0,
     "comments": 0,
-    "insights_error": "GET 18107501576356241/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AipBEnCvffVVIqwHhGUTAFy\"}}"
+    "insights_error": "GET 18107501576356241/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AKFVwiKer2wZCIoVUGE0avp\"}}"
   },
   "13-dongji": {
     "likes": 0,
     "comments": 0,
-    "insights_error": "GET 18095416631511672/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ap1ISwfgpR8AIswWF8q8bXE\"}}"
+    "insights_error": "GET 18095416631511672/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ATY8hLD21IVSbRlkPlAP5Z6\"}}"
   },
   "16-copluk": {
     "likes": 0,
     "comments": 0,
-    "insights_error": "GET 17878203024602279/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AIbLIGH4WvA4aL5hxUzkeND\"}}"
+    "insights_error": "GET 17878203024602279/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A4rc9ShkxyW6ZAaE-cKTQdr\"}}"
   },
   "17-paiting": {
     "likes": 0,
     "comments": 0,
-    "insights_error": "GET 18409269952206801/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AOaTLxjF3r7RoIrDoswMw8m\"}}"
+    "insights_error": "GET 18409269952206801/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgOhBa1LY3BZZFBNxAN2xAw\"}}"
+  },
+  "18-jeya": {
+    "likes": 0,
+    "comments": 0,
+    "insights_error": "GET 17994671304086910/insights → 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXf8T9bVNCs6TK9ZAe_3wPV\"}}"
   }
 }
