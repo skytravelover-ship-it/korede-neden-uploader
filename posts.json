@@ -386,6 +386,15 @@
       "reviewed": false,
       "category": "dil",
       "title": "숫자 두 벌 (시계는 왜 두 가지 숫자로 읽나? 고유어 수 하나·둘 / 한자어 수 일·이, 살·세, 두 시 삼십 분 오 초, 고유어 수는 백 이상에 안 씀, 한·두·세·네·스무, 터키 yek·dü·şeş·düşeş 비교)"
+    },
+    {
+      "id": "42-hanbok",
+      "type": "carousel",
+      "src": "studio/carousels/42-hanbok",
+      "day": null,
+      "reviewed": false,
+      "category": "gelenek",
+      "title": "한복 (한국인은 한복을 매일 입나? 사전 뜻: 명절·경사·상례·제례에 주로 입음, 저고리·치마·바지·두루마기, 저고리 길이 영조대 45cm→1890~1900년대 19cm→1970년대 고정, 한복엔 주머니가 없어 1880년대 이후 조끼 도입, 터키 yelek 비교)"
     }
   ]
 }

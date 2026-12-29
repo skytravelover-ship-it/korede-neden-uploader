@@ -434,4 +434,16 @@ POSTS.sj = [
   { t: 'steps', kicker: 'Ansiklopedide ve sözlükte', title: 'Dizilerin kuralları', items: ['Öz Korece sayılar <b>100 ve üstü</b> için kullanılmaz. 100, Çince kökenli <b>baek</b> (백) ile söylenir', 'Yüzden küçük bir sayıda iki dizi karışmaz: 65 ya <b>yesundaseot</b> ya da <b>yuksibo</b> olur', 'Bazı öz Korece sayılar birimden önce kısalır: hana → <b>han</b>, dul → <b>du</b>, set → <b>se</b>, net → <b>ne</b>, seumul → <b>seumu</b>', 'Türkçede de benzer bir iz var: TDK\'ye göre <b>yek</b>, <b>dü</b> ve <b>şeş</b> Farsça kökenlidir; “bir, iki, altı” demektir. Zar oyunlarındaki <b>düşeş</b> bu sayılardan gelir'] },
   { t: 'end', ko: '하나', rom: 'hana', kind: 'sayı', mean: 'Sayarken ilk gelen sayı: bir. Çince kökenli karşılığı il (일).', src: 'Kaynak: Standart Kore Dili Sözlüğü (“hana”, “il”, “sal”, “se”, “si”, “han”, “du”, “ne”, “seumu”, “baek”, “goyueo”, “hanjaeo”) · Kore Kültürü Ansiklopedisi (encykorea.aks.ac.kr: “Susa”) · Ulusal Kore Dili Enstitüsü, dil danışma örnekleri (korean.go.kr) · TDK Güncel Türkçe Sözlük (“yek”, “dü”, “şeş”, “düşeş”)' },
 ];
+// 한복 (2026-12-29 작성, 컨펌 대기)
+POSTS.hb = [
+  { t: 'cover', photo: 'han_selfie', pos: '50% 38%', kicker: 'Gelenek', q: 'Koreliler hanbok\'u her gün giyer mi?', dek: 'Hayır. Sözlüğe göre bugün daha çok bayramlarda, sevinçli günlerde ve törenlerde giyilir.' },
+  { t: 'text', photo: 'han_walk', pos: '50% 42%', kicker: 'Sözlükte', title: 'Kore\'ye özgü giysi', body: 'Standart Kore Dili Sözlüğü\'ne göre <b>hanbok</b> (한복), “Kore\'ye özgü giysi”. Bugün günlük giysiden çok <b>bayramlarda, sevinçli günlerde ve törenlerde</b> giyilir.' },
+  { t: 'trio', kicker: 'Parçalar', title: 'Hanbok neyden oluşur?', rows: [
+    ['저고리', 'jeogori', 'Üst giysi', 'Kadında kısa olur, erkekte bele kadar iner'],
+    ['치마 · 바지', 'chima · baji', 'Etek, pantolon', 'Kadın etek, erkek bol pantolon giyer'],
+    ['두루마기', 'durumagi', 'Üstlük', 'Dışarı çıkarken üste giyilir; dize kadar iner']] },
+  { t: 'steps', kicker: 'Tarihte', title: 'Jeogori kısaldı, uzadı', items: ['<b>4–6. yüzyıl</b>: Goguryeo mezar duvar resimlerinde üst giysi, pantolon, etek ve uzun üstlük görülür', '<b>Goryeo döneminin sonu</b>: kısa jeogori moda oldu; önü kapatan kumaş bağ (<b>goreum</b>) ortaya çıktı', 'Kral Yeongjo döneminde yaklaşık <b>45 cm</b> olan jeogori, 1890–1900\'lerde <b>19 cm</b>\'ye kadar kısaldı', '<b>1920\'lerde</b> yeniden uzamaya başladı; bugünkü boy 1970\'lerde yerleşti'] },
+  { t: 'text', kicker: 'Türkçede', title: 'Cep yoktu, yelek geldi', body: 'Kore Kültürü Ansiklopedisi\'ne göre hanbokta <b>cep yoktu</b>. 1880\'lerden sonra Kore\'ye erkek takım elbisesi girince yelek de hanboka eklendi. Cebi olduğu için çok hızlı yayıldı. Korecesi <b>jokki</b> (조끼).<br><br>TDK\'ye göre <b>yelek</b>, “kolsuz, önü açık veya düğmeli üst giysisi”. Kore sözlüğü de jokki için “kolsuz giysi; çoğu zaman cebi olur” der.' },
+  { t: 'end', ko: '한복', rom: 'hanbok', mean: 'Kore\'ye özgü giysi. Bugün daha çok bayramlarda ve törenlerde giyilir.', src: 'Kaynak: Standart Kore Dili Sözlüğü (“hanbok”, “jeogori”, “durumagi”, “goreum”, “jokki”) · Kore Kültürü Ansiklopedisi (encykorea.aks.ac.kr: “Hanbok”) · TDK Güncel Türkçe Sözlük (“yelek”)' },
+];
 const NAMES ={ A: ['Kore Notları', '@kore.notlari'], B: ['Kore\'de Neden?', '@korede.neden'], C: ['Kore\'de Neden?', '@korede.neden'] };
