@@ -446,4 +446,16 @@ POSTS.hb = [
   { t: 'text', kicker: 'Türkçede', title: 'Cep yoktu, yelek geldi', body: 'Kore Kültürü Ansiklopedisi\'ne göre hanbokta <b>cep yoktu</b>. 1880\'lerden sonra Kore\'ye erkek takım elbisesi girince yelek de hanboka eklendi. Cebi olduğu için çok hızlı yayıldı. Korecesi <b>jokki</b> (조끼).<br><br>TDK\'ye göre <b>yelek</b>, “kolsuz, önü açık veya düğmeli üst giysisi”. Kore sözlüğü de jokki için “kolsuz giysi; çoğu zaman cebi olur” der.' },
   { t: 'end', ko: '한복', rom: 'hanbok', mean: 'Kore\'ye özgü giysi. Bugün daha çok bayramlarda ve törenlerde giyilir.', src: 'Kaynak: Standart Kore Dili Sözlüğü (“hanbok”, “jeogori”, “durumagi”, “goreum”, “jokki”) · Kore Kültürü Ansiklopedisi (encykorea.aks.ac.kr: “Hanbok”) · TDK Güncel Türkçe Sözlük (“yelek”)' },
 ];
+// 한글 (2026-12-31 작성, 컨펌 대기)
+POSTS.hg = [
+  { t: 'cover', photo: 'hangeul_sejong', pos: '50% 42%', kicker: 'Dil', q: 'Kore alfabesini kim, ne zaman yaptı?', dek: 'Kral Sejong 1443\'te yaptı. 1446\'da bir kitapla halka duyuruldu.' },
+  { t: 'text', kicker: 'Sözlükte', title: 'Kore\'ye özgü yazı', body: 'Standart Kore Dili Sözlüğü\'ne göre <b>hangeul</b> (한글), “Kore\'ye özgü yazı”. Kral Sejong\'un Koreceyi yazmak için yaptığı <b>Hunminjeongeum</b>\'un 20. yüzyıldan sonraki adıdır.<br><br>Hunminjeongeum (훈민정음), “halka öğreten doğru ses” demektir.<br><br>1446\'da duyurulduğunda <b>28 harf</b> vardı. Bugünkü yazım kurallarında <b>24 harf</b> kullanılır: 14 ünsüz, 10 ünlü.' },
+  { t: 'trio', kicker: 'Ünsüzler', title: 'Harfin şekli nereden?', rows: [
+    ['ㄱ', 'g / k', 'Dil kökü', 'Dil kökünün boğazı kapatışını gösterir'],
+    ['ㄴ', 'n', 'Dil', 'Dilin üst diş etine değişini gösterir'],
+    ['ㅁ', 'm', 'Ağız', 'Ağzın şeklini gösterir']] },
+  { t: 'steps', kicker: 'Ansiklopedide', title: 'Beş harften bir alfabe', items: ['Diğer iki temel ünsüz: <b>ㅅ</b> (s) dişin, <b>ㅇ</b> boğazın şeklini gösterir', 'Ses güçlendikçe temel harfe <b>çizgi eklenir</b>: ㄱ → ㅋ, ㄴ → ㄷ → ㅌ, ㅅ → ㅈ → ㅊ', 'Üç temel ünlü <b>gök, yer ve insan</b> şeklindedir: ㆍ, ㅡ, ㅣ', 'Harfler <b>hece hece</b> bir araya gelir: ㅎ + ㅏ + ㄴ = 한 (han)'] },
+  { t: 'steps', kicker: 'Takvimde', title: '9 Ekim: Hangeul Günü', items: ['<b>1446</b>: alfabeyi anlatan kitap tamamlandı. Kitabın sonundaki tarihten hesaplanan gün <b>9 Ekim</b>\'dir', '<b>1926</b>: ilk kutlama “Gagya Günü” adıyla yapıldı. <b>1928</b>\'de adı Hangeul Günü oldu', '<b>1946</b>\'dan beri 9 Ekim\'de kutlanır. 2005\'te ulusal bayram oldu; 2013\'ten beri yeniden resmî tatil', 'TDK\'ye göre <b>alfabe</b>, “bir dilin seslerini gösteren, belirli bir sıraya göre dizilmiş belli sayıda harfin bütünü”. Hangeul\'da bu sayı bugün 24'] },
+  { t: 'end', ko: '한글', rom: 'hangeul', mean: 'Kore\'ye özgü yazı. Kral Sejong\'un 1443\'te yaptığı Hunminjeongeum\'un bugünkü adı.', src: 'Kaynak: Standart Kore Dili Sözlüğü (“hangeul”, “hunminjeongeum”, “hangeullal”) · Kore Kültürü Ansiklopedisi (encykorea.aks.ac.kr: “Hangeul”, “Hunminjeongeum”, “Hangeullal”) · TDK Güncel Türkçe Sözlük (“alfabe”)' },
+];
 const NAMES ={ A: ['Kore Notları', '@kore.notlari'], B: ['Kore\'de Neden?', '@korede.neden'], C: ['Kore\'de Neden?', '@korede.neden'] };
