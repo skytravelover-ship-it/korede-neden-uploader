@@ -459,3 +459,15 @@ POSTS.hg = [
   { t: 'end', ko: '한글', rom: 'hangeul', mean: 'Kore\'ye özgü yazı. Kral Sejong\'un 1443\'te yaptığı Hunminjeongeum\'un bugünkü adı.', src: 'Kaynak: Standart Kore Dili Sözlüğü (“hangeul”, “hunminjeongeum”, “hangeullal”) · Kore Kültürü Ansiklopedisi (encykorea.aks.ac.kr: “Hangeul”, “Hunminjeongeum”, “Hangeullal”) · TDK Güncel Türkçe Sözlük (“alfabe”)' },
 ];
 const NAMES ={ A: ['Kore Notları', '@kore.notlari'], B: ['Kore\'de Neden?', '@korede.neden'], C: ['Kore\'de Neden?', '@korede.neden'] };
+// 비빔밥 (2027-01-01 작성, 컨펌 대기)
+POSTS.bi = [
+  { t: 'cover', photo: 'bibim_sofra', pos: '50% 45%', kicker: 'Sofra', q: 'Bibimbap neden karıştırılıp yenir?', dek: 'Adı bunu söylüyor: bibimbap, “karıştırılan pilav” demek. Et, sebze ve çeşniler pilava katılıp karıştırılır.' },
+  { t: 'text', photo: 'bibim_kase', pos: '50% 40%', kicker: 'Sözlükte', title: 'Karıştırılıp yenen pilav', body: 'Sözlüğe göre <b>bibimbap</b> (비빔밥), et, sebze ve çeşitli çeşniler katılıp <b>karıştırılarak yenen pilav</b>. Ansiklopediye göre beyaz pilava kavrulmuş et ve sebze gibi yan yemekler katılır; her yörede yapılır.' },
+  { t: 'trio', kicker: 'Üç kelime', title: 'Bir fiil, iki ad', rows: [
+    ['비비다', 'bibida', 'Fiil', 'Bir malzemeye başka malzeme katıp karıştırmak'],
+    ['비빔', 'bibim', 'Karışık', 'Karıştırılıp yenen pilav ya da erişte yemeği'],
+    ['밥', 'bap', 'Pilav', 'Pirinç, arpa gibi tahıllar suyla pişirilir']] },
+  { t: 'steps', kicker: 'Tarihte', title: 'İlk yazılı tarif', items: ['Ansiklopediye göre bibimbap yazılı kaynaklarda ilk kez <b>1800\'lerin sonunda</b>, “Siuijeonseo” adlı yemek kitabında görülür', 'Tarif: et terbiye edilip kavrulur, sebzeler kavrulur; yağda kızartılan deniz yosunu <b>ufalanır</b>', 'Hepsi pilava katılır; bol <b>susam ve yağ</b> ile karıştırılıp kâseye konur', 'Üstüne, pişirilip küçük parçalar hâlinde kesilen <b>yumurta</b> dizilir'] },
+  { t: 'steps', kicker: 'Sofrada', title: 'Kim karıştırır?', items: ['Kavrulmuş <b>gochujang</b> (acı biber ezmesi) ayrı kapta verilir; acıyı herkes kendine göre ayarlar', 'Jeonju şehrinin bibimbapı ünlüdür. Eskiden <b>mutfakta karıştırılıp</b> getirilirdi', 'Bugün malzemeler pilavın üstüne dizilir; <b>yiyen kendisi karıştırır</b>', 'Ay takvimine göre yılın son gecesi: artan yan yemekler artan pilava katılır, karıştırılıp <b>gece yemeği</b> olarak paylaşılır (Kore Kültürü Ansiklopedisi)'] },
+  { t: 'end', ko: '비빔밥', rom: 'bibimbap', kind: 'ad', mean: 'Et, sebze ve çeşitli çeşniler katılıp karıştırılarak yenen pilav.', src: 'Kaynak: Standart Kore Dili Sözlüğü (“bibimbap”, “bibida”, “bibim”, “bap”) · Kore Kültürü Ansiklopedisi (encykorea.aks.ac.kr: “Bibimbap”, “Jeonju bibimbap”)' },
+];
